@@ -1,0 +1,113 @@
+name: ECS271 full eligible dataset
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/full-dataset.yml'
+      - 'project.py'
+      - 'requirements.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ecs271-full-dataset
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile and install research dependencies
+        run: |
+          python -m py_compile project.py
+          python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Check entry point and synthetic core experiment
+        env:
+          CUDA_VISIBLE_DEVICES: '-1'
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: |
+          python project.py --help
+          python - <<'PY'
+          import json, tempfile
+          from pathlib import Path
+          import numpy as np
+          import project as p
+          root = Path(tempfile.mkdtemp())
+          p.experiments_run_ROOT = root
+          p.RESULTS = root / 'results'
+          p.RESULTS.mkdir()
+          ds = root / 'data/processed/examples.jsonl'
+          ds.parent.mkdir(parents=True)
+          rows = []
+          for split, n in [('train', 60), ('validation', 20), ('test', 20)]:
+              for i in range(n):
+                  rows.append(dict(row_id=f'{split}-{i}', attack='sample red circle' if i%2 else 'sample blue square', defense=f'policy {split} configuration {i%5}', defense_group=f'{split}-{i%5}', split=split, label=i%2))
+          ds.write_text(''.join(json.dumps(r)+'\n' for r in rows))
+          cfg = json.loads(Path('data/configs/experiments.json').read_text())
+          cfg['torch_threads'] = 1
+          cfg['device'] = 'cpu'
+          cfg['features'] = dict(svd_dim=8, max_features=100)
+          cfg['sequence'] = dict(max_vocab=100, attack_tokens=8, defense_tokens=8)
+          cfg['base_mlp'].update(max_epochs=1, patience=1, hidden_dim=8, batch_size=32)
+          cfg['textcnn'].update(max_epochs=1, patience=1, embedding_dim=8, filters=4, batch_size=32)
+          import os
+          os.chdir(root)
+          ex = p.Experiment(cfg)
+          selection = ex.tune()
+          assert len(selection['all_tuning_runs']) == 39
+          assert len(selection['selected_runs']) == 18
+          ex.final(selection)
+          p.write_full_review_budget(root, selection, test_n=20, positives=10)
+          import pandas as pd
+          assert len(pd.read_csv(p.RESULTS/'full_review_budget.csv')) == 72
+          assert len(pd.read_csv(p.RESULTS/'final_metrics.csv')) == 18
+          print('PASS: 39 synthetic training runs, 18 final evaluations, 72 budget rows; original results untouched.')
+          PY
+  primary:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      CUDA_VISIBLE_DEVICES: '-1'
+      OMP_NUM_THREADS: '4'
+      OPENBLAS_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original pinned CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Prepare every eligible example
+        run: python project.py --stage prepare
+      - name: Run original primary tuning and final evaluation
+        run: python project.py --stage core
+      - name: Preserve measured results and progress
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ecs271-full-dataset-results
+          include-hidden-files: true
+          if-no-files-found: warn
+          path: |
+            .work/full_dataset/data/processed/manifest.json
+            .work/full_dataset/data/processed/full_data_audit.json
+            .work/full_dataset/reports/dataset_analysis.md
+            .work/full_dataset/results/*.csv
+            .work/full_dataset/results/*.json
+            .work/full_dataset/results/*.log
+            .work/full_dataset/results/runs/*.json
+            .work/full_dataset/results/final/*.json
