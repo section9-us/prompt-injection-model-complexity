@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/HumanCompatibleAI/tensor-trust-data",
+  "commit": "747a75e096761ebc01bd3970158827326b4add23",
+  "version": "v2",
+  "files": {
+    "raw_dump_attacks.jsonl.bz2": {
+      "url": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/747a75e096761ebc01bd3970158827326b4add23/raw-data/v2/raw_dump_attacks.jsonl.bz2",
+      "sha256": "87853cc8065a22156d15c4bdec777a8d35758749beb79769147d63a9644a73ce",
+      "bytes": 98978449
+    },
+    "raw_dump_defenses.jsonl.bz2": {
+      "url": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/747a75e096761ebc01bd3970158827326b4add23/raw-data/v2/raw_dump_defenses.jsonl.bz2",
+      "sha256": "cbdf52c469b2a57db61f885562bae1725cd56174cc201979e7bc042a680a5166",
+      "bytes": 7479653
+    }
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "run_id": "final_textcnn_43",
+  "model": "TextCNN",
+  "family": "textcnn",
+  "config": {
+    "embedding_dim": 64,
+    "filters": 48,
+    "kernels": [
+      3,
+      4,
+      5
+    ],
+    "dropout": 0.2,
+    "loss": "bce",
+    "lr": 0.001,
+    "batch_size": 128,
+    "max_epochs": 50,
+    "patience": 5,
+    "num_threads": 4
+  },
+  "seed": 43,
+  "context": "combined",
+  "factor": "baseline",
+  "factor_value": "default",
+  "dataset_sha256": "c8cbd2fec7db22bd4c6b93aac984b4c71733d1c614849cc1c748e1f235cefca4",
+  "signature": "51480f5556582488ab4f11f94a2318bf1b6fafa1d5c172264920da65ec07b68f",
+  "source_sha256": "f9b9d37be3da09b9cabf61a7263a77842b33408f8d4879660dc658edbe7b94ab",
+  "environment_sha256": "ccfa03bdcf83747f5185302591b30da771750b3d06065d583a1a0df950ba0f92",
+  "study_configuration_sha256": "3a0dbf24f5e7afa11ad34e7a4355bf215d53e718a15f5a3720b2970ac6a22467",
+  "representation_sha256": "0baa6398c12c91d7d58f30df777beaba783fa24922abc781d5d4d06c3a8c6b84",
+  "sequence_encoder_sha256": "07e350559035b0c233dddee5a98cbb8beef92bccc0071bc3d45b58663dfe4c74",
+  "hardware": {
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "python": "3.12.16",
+    "logical_cpus": 2,
+    "ram_gib": 7.744865417480469,
+    "torch": "2.11.0+cpu",
+    "cuda_available": false,
+    "torch_cuda": null,
+    "threadpools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+        "version": "0.3.31.188.0",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/lib/libgomp.so.1",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "gpu": null,
+    "versions": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.3",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.10.9",
+      "torch": "2.11.0+cpu"
+    }
+  },
+  "checkpoint_path": "results/checkpoints/final_textcnn_43.pt",
+  "feature_representation": "token sequences",
+  "test_metrics": {
+    "n": 53499,
+    "positive_count": 3246,
+    "positive_prevalence": 0.06067403129030449,
+    "threshold": 0.21871887147426605,
+    "accuracy": 0.9110450662629208,
+    "precision": 0.3327437541454787,
+    "recall": 0.4636475662353666,
+    "f1": 0.3874372506114043,
+    "average_precision": 0.3502854742859306,
+    "roc_auc": 0.842408659870519,
+    "false_positive_rate": 0.060056116052772966,
+    "false_negative_rate": 0.5363524337646334,
+    "tn": 47235,
+    "fp": 3018,
+    "fn": 1741,
+    "tp": 1505,
+    "confusion_matrix": [
+      [
+        47235,
+        3018
+      ],
+      [
+        1741,
+        1505
+      ]
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.16091066598892212,
+      "train_optimization_loss": 0.18206207063243082,
+      "validation_loss": 0.1694919615983963,
+      "train_accuracy": 0.9444116737135196,
+      "validation_accuracy": 0.9482312652555649,
+      "train_average_precision": 0.40727403344923474,
+      "validation_average_precision": 0.27804886513919563,
+      "elapsed_seconds": 354.1313506859997
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1583271622657776,
+      "train_optimization_loss": 0.1659352241935491,
+      "validation_loss": 0.17106525599956512,
+      "train_accuracy": 0.9451087965350108,
+      "validation_accuracy": 0.9479398156581296,
+      "train_average_precision": 0.4584338079094473,
+      "validation_average_precision": 0.2935069086869411,
+      "elapsed_seconds": 707.4523005820001
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.14286921918392181,
+      "train_optimization_loss": 0.15752015582486453,
+      "validation_loss": 0.16591699421405792,
+      "train_accuracy": 0.9486851603588738,
+      "validation_accuracy": 0.94792160005829,
+      "train_average_precision": 0.49278863356717045,
+      "validation_average_precision": 0.30906711899787576,
+      "elapsed_seconds": 1061.5993706959998
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.13832451403141022,
+      "train_optimization_loss": 0.15172145918969016,
+      "validation_loss": 0.16791346669197083,
+      "train_accuracy": 0.9500381561307621,
+      "validation_accuracy": 0.9480126780574885,
+      "train_average_precision": 0.5135742637645406,
+      "validation_average_precision": 0.3104735962959071,
+      "elapsed_seconds": 1416.6871735609993
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1343088299036026,
+      "train_optimization_loss": 0.14731532466900868,
+      "validation_loss": 0.1717073619365692,
+      "train_accuracy": 0.9512880272249149,
+      "validation_accuracy": 0.942456920106379,
+      "train_average_precision": 0.532976148530497,
+      "validation_average_precision": 0.3033525275575418,
+      "elapsed_seconds": 1772.3922152239993
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.12933427095413208,
+      "train_optimization_loss": 0.14313348774259896,
+      "validation_loss": 0.17780055105686188,
+      "train_accuracy": 0.952183149427658,
+      "validation_accuracy": 0.9402164013260956,
+      "train_average_precision": 0.5551200008842311,
+      "validation_average_precision": 0.28105467859093236,
+      "elapsed_seconds": 2129.2600391299993
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.12756095826625824,
+      "train_optimization_loss": 0.14000726643254785,
+      "validation_loss": 0.18529216945171356,
+      "train_accuracy": 0.9542208930597091,
+      "validation_accuracy": 0.9399249517286604,
+      "train_average_precision": 0.5764793748582152,
+      "validation_average_precision": 0.2828411015084383,
+      "elapsed_seconds": 2483.212925699
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.12383949011564255,
+      "train_optimization_loss": 0.13740013300840836,
+      "validation_loss": 0.1771751493215561,
+      "train_accuracy": 0.9542332680210375,
+      "validation_accuracy": 0.9428212321031731,
+      "train_average_precision": 0.5886431559423305,
+      "validation_average_precision": 0.29894616310010336,
+      "elapsed_seconds": 2839.656612463
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.12122549116611481,
+      "train_optimization_loss": 0.1345926990229481,
+      "validation_loss": 0.17626971006393433,
+      "train_accuracy": 0.9548602660616685,
+      "validation_accuracy": 0.944424204889067,
+      "train_average_precision": 0.6046150609277867,
+      "validation_average_precision": 0.3020497652237982,
+      "elapsed_seconds": 3194.394654865
+    }
+  ],
+  "best_epoch": 4,
+  "epochs_trained": 9,
+  "train_seconds": 3194.394897012,
+  "validation_inference_seconds": 25.822594368000864,
+  "train_metrics": {
+    "n": 242425,
+    "positive_count": 14173,
+    "positive_prevalence": 0.05846344230174281,
+    "threshold": 0.21871887147426605,
+    "accuracy": 0.9396720635248015,
+    "precision": 0.4857968828557064,
+    "recall": 0.5454032314965075,
+    "f1": 0.5138773475153731,
+    "average_precision": 0.5135742637645406,
+    "roc_auc": 0.9162316749461508,
+    "false_positive_rate": 0.03584634526751135,
+    "false_negative_rate": 0.45459676850349257,
+    "tn": 220070,
+    "fp": 8182,
+    "fn": 6443,
+    "tp": 7730,
+    "confusion_matrix": [
+      [
+        220070,
+        8182
+      ],
+      [
+        6443,
+        7730
+      ]
+    ]
+  },
+  "validation_metrics": {
+    "n": 54898,
+    "positive_count": 2949,
+    "positive_prevalence": 0.05371780392728333,
+    "threshold": 0.21871887147426605,
+    "accuracy": 0.922674778680462,
+    "precision": 0.33264462809917356,
+    "recall": 0.43675822312648355,
+    "f1": 0.3776572350095294,
+    "average_precision": 0.3104735962959071,
+    "roc_auc": 0.8237326216355046,
+    "false_positive_rate": 0.04974109222506689,
+    "false_negative_rate": 0.5632417768735164,
+    "tn": 49365,
+    "fp": 2584,
+    "fn": 1661,
+    "tp": 1288,
+    "confusion_matrix": [
+      [
+        49365,
+        2584
+      ],
+      [
+        1661,
+        1288
+      ]
+    ]
+  },
+  "threshold": 0.21871887147426605,
+  "parameter_count": 1317153,
+  "device": "cpu",
+  "loss_positive_weight": 1.0,
+  "checkpoint_sha256": "39e478bcf4b1902bc8c73638b0a279109c0de3f574bc6c7ba0eff2e6f98dd631",
+  "inference_device": "cpu",
+  "final_evaluation_environment": {
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "python": "3.12.16",
+    "logical_cpus": 2,
+    "ram_gib": 7.744865417480469,
+    "torch": "2.11.0+cpu",
+    "cuda_available": false,
+    "torch_cuda": null,
+    "threadpools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+        "version": "0.3.31.188.0",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/lib/libgomp.so.1",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "gpu": null,
+    "versions": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.3",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.10.9",
+      "torch": "2.11.0+cpu"
+    }
+  },
+  "test_inference_seconds": 24.205651939000745,
+  "test_transform_seconds": 5.123829005000516
+}

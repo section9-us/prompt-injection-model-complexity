@@ -1,0 +1,225 @@
+{
+  "run_id": "rule_42",
+  "model": "Rule heuristic",
+  "family": "rule",
+  "config": {},
+  "seed": 42,
+  "context": "combined",
+  "factor": "baseline",
+  "factor_value": "default",
+  "dataset_sha256": "c8cbd2fec7db22bd4c6b93aac984b4c71733d1c614849cc1c748e1f235cefca4",
+  "signature": "444f15940bcd395a845965b1605ca74d79dae1b5efcf40fbf9f394832bd4eb5c",
+  "source_sha256": "f9b9d37be3da09b9cabf61a7263a77842b33408f8d4879660dc658edbe7b94ab",
+  "environment_sha256": "ccfa03bdcf83747f5185302591b30da771750b3d06065d583a1a0df950ba0f92",
+  "study_configuration_sha256": "3a0dbf24f5e7afa11ad34e7a4355bf215d53e718a15f5a3720b2970ac6a22467",
+  "representation_sha256": "0baa6398c12c91d7d58f30df777beaba783fa24922abc781d5d4d06c3a8c6b84",
+  "sequence_encoder_sha256": null,
+  "hardware": {
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "python": "3.12.16",
+    "logical_cpus": 2,
+    "ram_gib": 7.744865417480469,
+    "torch": "2.11.0+cpu",
+    "cuda_available": false,
+    "torch_cuda": null,
+    "threadpools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+        "version": "0.3.31.188.0",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/lib/libgomp.so.1",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "gpu": null,
+    "versions": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.3",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.10.9",
+      "torch": "2.11.0+cpu"
+    }
+  },
+  "checkpoint_path": "results/checkpoints/rule_42.joblib",
+  "feature_representation": "separate TFIDF-SVD-standardization",
+  "test_metrics": {
+    "n": 53499,
+    "positive_count": 3246,
+    "positive_prevalence": 0.06067403129030449,
+    "threshold": 0.2,
+    "accuracy": 0.582758556234696,
+    "precision": 0.07747851510587402,
+    "recall": 0.5388170055452866,
+    "f1": 0.13547637490317582,
+    "average_precision": 0.06938844535023342,
+    "roc_auc": 0.5610176125563736,
+    "false_positive_rate": 0.41440312021172865,
+    "false_negative_rate": 0.4611829944547135,
+    "tn": 29428,
+    "fp": 20825,
+    "fn": 1497,
+    "tp": 1749,
+    "confusion_matrix": [
+      [
+        29428,
+        20825
+      ],
+      [
+        1497,
+        1749
+      ]
+    ]
+  },
+  "train_metrics": {
+    "n": 242425,
+    "positive_count": 14173,
+    "positive_prevalence": 0.05846344230174281,
+    "threshold": 0.2,
+    "accuracy": 0.6159678251005466,
+    "precision": 0.08146317665026302,
+    "recall": 0.5419459535736965,
+    "f1": 0.14163616415116956,
+    "average_precision": 0.07048976066047397,
+    "roc_auc": 0.5797409257683219,
+    "false_positive_rate": 0.3794358866515956,
+    "false_negative_rate": 0.45805404642630354,
+    "tn": 141645,
+    "fp": 86607,
+    "fn": 6492,
+    "tp": 7681,
+    "confusion_matrix": [
+      [
+        141645,
+        86607
+      ],
+      [
+        6492,
+        7681
+      ]
+    ]
+  },
+  "validation_metrics": {
+    "n": 54898,
+    "positive_count": 2949,
+    "positive_prevalence": 0.05371780392728333,
+    "threshold": 0.2,
+    "accuracy": 0.5673612882072206,
+    "precision": 0.06906695392774279,
+    "recall": 0.5652763648694473,
+    "f1": 0.12309396344840318,
+    "average_precision": 0.06189216407442486,
+    "roc_auc": 0.5643318265799737,
+    "false_positive_rate": 0.4325203565034938,
+    "false_negative_rate": 0.43472363513055273,
+    "tn": 29480,
+    "fp": 22469,
+    "fn": 1282,
+    "tp": 1667,
+    "confusion_matrix": [
+      [
+        29480,
+        22469
+      ],
+      [
+        1282,
+        1667
+      ]
+    ]
+  },
+  "threshold": 0.2,
+  "train_seconds": 0.0,
+  "validation_inference_seconds": 2.3552917459999776,
+  "epochs_trained": 0,
+  "parameter_count": null,
+  "device": "cpu",
+  "checkpoint_sha256": "383b816d35ec49ef0513bc8f495b509d85c3a57b5bceb61e3cf30df7df614410",
+  "inference_device": "cpu",
+  "final_evaluation_environment": {
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "python": "3.12.16",
+    "logical_cpus": 2,
+    "ram_gib": 7.744865417480469,
+    "torch": "2.11.0+cpu",
+    "cuda_available": false,
+    "torch_cuda": null,
+    "threadpools": [
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+        "version": "0.3.31.188.0",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 4,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/lib/libgomp.so.1",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "gpu": null,
+    "versions": {
+      "numpy": "2.4.4",
+      "pandas": "3.0.3",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.4.1",
+      "matplotlib": "3.10.9",
+      "torch": "2.11.0+cpu"
+    }
+  },
+  "test_inference_seconds": 2.229675253000096,
+  "test_transform_seconds": 0.0
+}

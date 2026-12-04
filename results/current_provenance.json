@@ -1,0 +1,21 @@
+{
+  "source": {
+    "files": {
+      "project.py": "3864ee5e6fac7dfa5bc6de35498c222b4a8f97feabf501a512c87c22c5c2fb64"
+    },
+    "sha256": "f9b9d37be3da09b9cabf61a7263a77842b33408f8d4879660dc658edbe7b94ab"
+  },
+  "environment": {
+    "versions": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pandas": "3.0.3",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.4.1",
+      "torch": "2.11.0+cpu",
+      "joblib": "1.5.3"
+    },
+    "torch_build": "2.11.0+cpu",
+    "sha256": "ccfa03bdcf83747f5185302591b30da771750b3d06065d583a1a0df950ba0f92"
+  }
+}

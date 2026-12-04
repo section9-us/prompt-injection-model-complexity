@@ -1,0 +1,4 @@
+# Preserve verified source and artifact hashes across checkouts.
+* -text
+*.pdf binary
+*.png binary

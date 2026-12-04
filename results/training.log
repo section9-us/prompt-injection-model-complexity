@@ -1,0 +1,469 @@
+TRAIN rule_42
+DONE rule_42: val AP=0.0619, 0.0s
+TRAIN logistic_C0.1_42
+DONE logistic_C0.1_42: val AP=0.3043, 1.7s
+TRAIN logistic_C1.0_42
+DONE logistic_C1.0_42: val AP=0.3035, 1.8s
+TRAIN logistic_C10.0_42
+DONE logistic_C10.0_42: val AP=0.3035, 1.8s
+TRAIN mlp_base_42
+EPOCH mlp_base_42 1/50 loss=0.15221 train_acc=0.9475 val_acc=0.9463 val_AP=0.28996
+EPOCH mlp_base_42 2/50 loss=0.14625 train_acc=0.9488 val_acc=0.9484 val_AP=0.31604
+EPOCH mlp_base_42 3/50 loss=0.14149 train_acc=0.9505 val_acc=0.9456 val_AP=0.31198
+EPOCH mlp_base_42 4/50 loss=0.14021 train_acc=0.9513 val_acc=0.9476 val_AP=0.32304
+EPOCH mlp_base_42 5/50 loss=0.13620 train_acc=0.9520 val_acc=0.9483 val_AP=0.32963
+EPOCH mlp_base_42 6/50 loss=0.13212 train_acc=0.9530 val_acc=0.9470 val_AP=0.31204
+EPOCH mlp_base_42 7/50 loss=0.12960 train_acc=0.9539 val_acc=0.9464 val_AP=0.32660
+EPOCH mlp_base_42 8/50 loss=0.12763 train_acc=0.9544 val_acc=0.9462 val_AP=0.32473
+EPOCH mlp_base_42 9/50 loss=0.12534 train_acc=0.9551 val_acc=0.9462 val_AP=0.32299
+EPOCH mlp_base_42 10/50 loss=0.12513 train_acc=0.9553 val_acc=0.9467 val_AP=0.33524
+EPOCH mlp_base_42 11/50 loss=0.12190 train_acc=0.9558 val_acc=0.9464 val_AP=0.33471
+EPOCH mlp_base_42 12/50 loss=0.12169 train_acc=0.9565 val_acc=0.9448 val_AP=0.31164
+EPOCH mlp_base_42 13/50 loss=0.12000 train_acc=0.9560 val_acc=0.9470 val_AP=0.31495
+EPOCH mlp_base_42 14/50 loss=0.11952 train_acc=0.9559 val_acc=0.9474 val_AP=0.32595
+EPOCH mlp_base_42 15/50 loss=0.11590 train_acc=0.9576 val_acc=0.9456 val_AP=0.31065
+DONE mlp_base_42: val AP=0.3352, 73.6s
+TRAIN fc_42
+EPOCH fc_42 1/50 loss=0.27616 train_acc=0.9435 val_acc=0.9457 val_AP=0.27191
+EPOCH fc_42 2/50 loss=0.19251 train_acc=0.9438 val_acc=0.9476 val_AP=0.28645
+EPOCH fc_42 3/50 loss=0.17272 train_acc=0.9443 val_acc=0.9482 val_AP=0.30174
+EPOCH fc_42 4/50 loss=0.16802 train_acc=0.9445 val_acc=0.9479 val_AP=0.30380
+EPOCH fc_42 5/50 loss=0.16716 train_acc=0.9444 val_acc=0.9487 val_AP=0.30532
+EPOCH fc_42 6/50 loss=0.16685 train_acc=0.9443 val_acc=0.9480 val_AP=0.29233
+EPOCH fc_42 7/50 loss=0.16685 train_acc=0.9446 val_acc=0.9481 val_AP=0.30470
+EPOCH fc_42 8/50 loss=0.16680 train_acc=0.9444 val_acc=0.9474 val_AP=0.29575
+EPOCH fc_42 9/50 loss=0.16673 train_acc=0.9446 val_acc=0.9472 val_AP=0.29739
+EPOCH fc_42 10/50 loss=0.16690 train_acc=0.9444 val_acc=0.9480 val_AP=0.30935
+EPOCH fc_42 11/50 loss=0.16682 train_acc=0.9448 val_acc=0.9478 val_AP=0.29948
+EPOCH fc_42 12/50 loss=0.16680 train_acc=0.9447 val_acc=0.9481 val_AP=0.30340
+EPOCH fc_42 13/50 loss=0.16684 train_acc=0.9447 val_acc=0.9484 val_AP=0.29200
+EPOCH fc_42 14/50 loss=0.16674 train_acc=0.9446 val_acc=0.9486 val_AP=0.30518
+EPOCH fc_42 15/50 loss=0.16683 train_acc=0.9445 val_acc=0.9478 val_AP=0.30132
+DONE fc_42: val AP=0.3094, 32.6s
+TRAIN xgboost_depth3_42
+DONE xgboost_depth3_42: val AP=0.3188, 28.4s
+TRAIN xgboost_depth6_42
+DONE xgboost_depth6_42: val AP=0.3559, 45.7s
+TRAIN mlp_depth_1_42
+EPOCH mlp_depth_1_42 1/50 loss=0.27616 train_acc=0.9435 val_acc=0.9457 val_AP=0.27191
+EPOCH mlp_depth_1_42 2/50 loss=0.19251 train_acc=0.9438 val_acc=0.9476 val_AP=0.28645
+EPOCH mlp_depth_1_42 3/50 loss=0.17272 train_acc=0.9443 val_acc=0.9482 val_AP=0.30174
+EPOCH mlp_depth_1_42 4/50 loss=0.16802 train_acc=0.9445 val_acc=0.9479 val_AP=0.30380
+EPOCH mlp_depth_1_42 5/50 loss=0.16716 train_acc=0.9444 val_acc=0.9487 val_AP=0.30532
+EPOCH mlp_depth_1_42 6/50 loss=0.16685 train_acc=0.9443 val_acc=0.9480 val_AP=0.29233
+EPOCH mlp_depth_1_42 7/50 loss=0.16685 train_acc=0.9446 val_acc=0.9481 val_AP=0.30470
+EPOCH mlp_depth_1_42 8/50 loss=0.16680 train_acc=0.9444 val_acc=0.9474 val_AP=0.29575
+EPOCH mlp_depth_1_42 9/50 loss=0.16673 train_acc=0.9446 val_acc=0.9472 val_AP=0.29739
+EPOCH mlp_depth_1_42 10/50 loss=0.16690 train_acc=0.9444 val_acc=0.9480 val_AP=0.30935
+EPOCH mlp_depth_1_42 11/50 loss=0.16682 train_acc=0.9448 val_acc=0.9478 val_AP=0.29948
+EPOCH mlp_depth_1_42 12/50 loss=0.16680 train_acc=0.9447 val_acc=0.9481 val_AP=0.30340
+EPOCH mlp_depth_1_42 13/50 loss=0.16684 train_acc=0.9447 val_acc=0.9484 val_AP=0.29200
+EPOCH mlp_depth_1_42 14/50 loss=0.16674 train_acc=0.9446 val_acc=0.9486 val_AP=0.30518
+EPOCH mlp_depth_1_42 15/50 loss=0.16683 train_acc=0.9445 val_acc=0.9478 val_AP=0.30132
+DONE mlp_depth_1_42: val AP=0.3094, 32.9s
+TRAIN mlp_depth_2_42
+EPOCH mlp_depth_2_42 1/50 loss=0.15225 train_acc=0.9472 val_acc=0.9483 val_AP=0.30073
+EPOCH mlp_depth_2_42 2/50 loss=0.14476 train_acc=0.9486 val_acc=0.9489 val_AP=0.32590
+EPOCH mlp_depth_2_42 3/50 loss=0.13969 train_acc=0.9503 val_acc=0.9475 val_AP=0.33120
+EPOCH mlp_depth_2_42 4/50 loss=0.13642 train_acc=0.9507 val_acc=0.9485 val_AP=0.33593
+EPOCH mlp_depth_2_42 5/50 loss=0.13289 train_acc=0.9515 val_acc=0.9488 val_AP=0.34391
+EPOCH mlp_depth_2_42 6/50 loss=0.13033 train_acc=0.9525 val_acc=0.9478 val_AP=0.31719
+EPOCH mlp_depth_2_42 7/50 loss=0.12842 train_acc=0.9532 val_acc=0.9469 val_AP=0.34474
+EPOCH mlp_depth_2_42 8/50 loss=0.12637 train_acc=0.9533 val_acc=0.9464 val_AP=0.32929
+EPOCH mlp_depth_2_42 9/50 loss=0.12432 train_acc=0.9542 val_acc=0.9462 val_AP=0.33922
+EPOCH mlp_depth_2_42 10/50 loss=0.12341 train_acc=0.9547 val_acc=0.9459 val_AP=0.34488
+EPOCH mlp_depth_2_42 11/50 loss=0.12175 train_acc=0.9543 val_acc=0.9470 val_AP=0.33477
+EPOCH mlp_depth_2_42 12/50 loss=0.12072 train_acc=0.9553 val_acc=0.9464 val_AP=0.33995
+EPOCH mlp_depth_2_42 13/50 loss=0.11920 train_acc=0.9554 val_acc=0.9470 val_AP=0.32956
+EPOCH mlp_depth_2_42 14/50 loss=0.11913 train_acc=0.9548 val_acc=0.9489 val_AP=0.34306
+EPOCH mlp_depth_2_42 15/50 loss=0.11731 train_acc=0.9556 val_acc=0.9458 val_AP=0.32961
+DONE mlp_depth_2_42: val AP=0.3449, 55.9s
+TRAIN mlp_depth_5_42
+EPOCH mlp_depth_5_42 1/50 loss=0.15529 train_acc=0.9476 val_acc=0.9432 val_AP=0.29401
+EPOCH mlp_depth_5_42 2/50 loss=0.14530 train_acc=0.9489 val_acc=0.9475 val_AP=0.31833
+EPOCH mlp_depth_5_42 3/50 loss=0.14037 train_acc=0.9509 val_acc=0.9461 val_AP=0.32617
+EPOCH mlp_depth_5_42 4/50 loss=0.13892 train_acc=0.9515 val_acc=0.9480 val_AP=0.33069
+EPOCH mlp_depth_5_42 5/50 loss=0.13582 train_acc=0.9521 val_acc=0.9464 val_AP=0.32051
+EPOCH mlp_depth_5_42 6/50 loss=0.13087 train_acc=0.9529 val_acc=0.9462 val_AP=0.32559
+EPOCH mlp_depth_5_42 7/50 loss=0.12862 train_acc=0.9541 val_acc=0.9451 val_AP=0.33294
+EPOCH mlp_depth_5_42 8/50 loss=0.12766 train_acc=0.9535 val_acc=0.9457 val_AP=0.32712
+EPOCH mlp_depth_5_42 9/50 loss=0.12511 train_acc=0.9545 val_acc=0.9472 val_AP=0.32813
+EPOCH mlp_depth_5_42 10/50 loss=0.12799 train_acc=0.9557 val_acc=0.9455 val_AP=0.33693
+EPOCH mlp_depth_5_42 11/50 loss=0.12168 train_acc=0.9558 val_acc=0.9456 val_AP=0.32811
+EPOCH mlp_depth_5_42 12/50 loss=0.12391 train_acc=0.9566 val_acc=0.9444 val_AP=0.31799
+EPOCH mlp_depth_5_42 13/50 loss=0.11731 train_acc=0.9567 val_acc=0.9444 val_AP=0.30902
+EPOCH mlp_depth_5_42 14/50 loss=0.11629 train_acc=0.9563 val_acc=0.9455 val_AP=0.31228
+EPOCH mlp_depth_5_42 15/50 loss=0.11896 train_acc=0.9568 val_acc=0.9432 val_AP=0.31467
+DONE mlp_depth_5_42: val AP=0.3369, 110.6s
+TRAIN mlp_hidden_dim_64_42
+EPOCH mlp_hidden_dim_64_42 1/50 loss=0.15325 train_acc=0.9473 val_acc=0.9470 val_AP=0.29355
+EPOCH mlp_hidden_dim_64_42 2/50 loss=0.14779 train_acc=0.9482 val_acc=0.9480 val_AP=0.31070
+EPOCH mlp_hidden_dim_64_42 3/50 loss=0.14482 train_acc=0.9498 val_acc=0.9467 val_AP=0.31584
+EPOCH mlp_hidden_dim_64_42 4/50 loss=0.14300 train_acc=0.9507 val_acc=0.9480 val_AP=0.32289
+EPOCH mlp_hidden_dim_64_42 5/50 loss=0.14014 train_acc=0.9510 val_acc=0.9477 val_AP=0.32499
+EPOCH mlp_hidden_dim_64_42 6/50 loss=0.13841 train_acc=0.9513 val_acc=0.9466 val_AP=0.30135
+EPOCH mlp_hidden_dim_64_42 7/50 loss=0.13662 train_acc=0.9522 val_acc=0.9469 val_AP=0.31980
+EPOCH mlp_hidden_dim_64_42 8/50 loss=0.13596 train_acc=0.9521 val_acc=0.9471 val_AP=0.31536
+EPOCH mlp_hidden_dim_64_42 9/50 loss=0.13482 train_acc=0.9533 val_acc=0.9458 val_AP=0.31948
+EPOCH mlp_hidden_dim_64_42 10/50 loss=0.13337 train_acc=0.9537 val_acc=0.9460 val_AP=0.32605
+EPOCH mlp_hidden_dim_64_42 11/50 loss=0.13238 train_acc=0.9535 val_acc=0.9471 val_AP=0.31551
+EPOCH mlp_hidden_dim_64_42 12/50 loss=0.13056 train_acc=0.9544 val_acc=0.9459 val_AP=0.32511
+EPOCH mlp_hidden_dim_64_42 13/50 loss=0.12993 train_acc=0.9543 val_acc=0.9465 val_AP=0.30604
+EPOCH mlp_hidden_dim_64_42 14/50 loss=0.12955 train_acc=0.9541 val_acc=0.9474 val_AP=0.31949
+EPOCH mlp_hidden_dim_64_42 15/50 loss=0.12778 train_acc=0.9546 val_acc=0.9458 val_AP=0.31748
+DONE mlp_hidden_dim_64_42: val AP=0.3261, 57.5s
+TRAIN mlp_hidden_dim_256_42
+EPOCH mlp_hidden_dim_256_42 1/50 loss=0.15137 train_acc=0.9480 val_acc=0.9465 val_AP=0.29407
+EPOCH mlp_hidden_dim_256_42 2/50 loss=0.14323 train_acc=0.9497 val_acc=0.9479 val_AP=0.32098
+EPOCH mlp_hidden_dim_256_42 3/50 loss=0.13770 train_acc=0.9512 val_acc=0.9470 val_AP=0.32975
+EPOCH mlp_hidden_dim_256_42 4/50 loss=0.13524 train_acc=0.9520 val_acc=0.9479 val_AP=0.33882
+EPOCH mlp_hidden_dim_256_42 5/50 loss=0.12969 train_acc=0.9526 val_acc=0.9486 val_AP=0.33535
+EPOCH mlp_hidden_dim_256_42 6/50 loss=0.12549 train_acc=0.9533 val_acc=0.9480 val_AP=0.31709
+EPOCH mlp_hidden_dim_256_42 7/50 loss=0.12219 train_acc=0.9548 val_acc=0.9473 val_AP=0.33051
+EPOCH mlp_hidden_dim_256_42 8/50 loss=0.11904 train_acc=0.9559 val_acc=0.9462 val_AP=0.33364
+EPOCH mlp_hidden_dim_256_42 9/50 loss=0.11703 train_acc=0.9563 val_acc=0.9456 val_AP=0.32824
+DONE mlp_hidden_dim_256_42: val AP=0.3388, 65.3s
+TRAIN mlp_activation_tanh_42
+EPOCH mlp_activation_tanh_42 1/50 loss=0.16651 train_acc=0.9451 val_acc=0.9468 val_AP=0.28103
+EPOCH mlp_activation_tanh_42 2/50 loss=0.15792 train_acc=0.9464 val_acc=0.9479 val_AP=0.30096
+EPOCH mlp_activation_tanh_42 3/50 loss=0.15194 train_acc=0.9486 val_acc=0.9475 val_AP=0.32202
+EPOCH mlp_activation_tanh_42 4/50 loss=0.14695 train_acc=0.9495 val_acc=0.9460 val_AP=0.31937
+EPOCH mlp_activation_tanh_42 5/50 loss=0.14119 train_acc=0.9506 val_acc=0.9477 val_AP=0.32809
+EPOCH mlp_activation_tanh_42 6/50 loss=0.13668 train_acc=0.9519 val_acc=0.9464 val_AP=0.31067
+EPOCH mlp_activation_tanh_42 7/50 loss=0.13265 train_acc=0.9530 val_acc=0.9469 val_AP=0.33845
+EPOCH mlp_activation_tanh_42 8/50 loss=0.12955 train_acc=0.9533 val_acc=0.9462 val_AP=0.32488
+EPOCH mlp_activation_tanh_42 9/50 loss=0.12531 train_acc=0.9549 val_acc=0.9453 val_AP=0.33060
+EPOCH mlp_activation_tanh_42 10/50 loss=0.12280 train_acc=0.9551 val_acc=0.9470 val_AP=0.33896
+EPOCH mlp_activation_tanh_42 11/50 loss=0.12036 train_acc=0.9555 val_acc=0.9471 val_AP=0.33169
+EPOCH mlp_activation_tanh_42 12/50 loss=0.11720 train_acc=0.9571 val_acc=0.9457 val_AP=0.33917
+EPOCH mlp_activation_tanh_42 13/50 loss=0.11481 train_acc=0.9572 val_acc=0.9464 val_AP=0.32590
+EPOCH mlp_activation_tanh_42 14/50 loss=0.11355 train_acc=0.9571 val_acc=0.9468 val_AP=0.33166
+EPOCH mlp_activation_tanh_42 15/50 loss=0.11052 train_acc=0.9588 val_acc=0.9447 val_AP=0.33403
+EPOCH mlp_activation_tanh_42 16/50 loss=0.10845 train_acc=0.9590 val_acc=0.9462 val_AP=0.32595
+EPOCH mlp_activation_tanh_42 17/50 loss=0.10649 train_acc=0.9601 val_acc=0.9431 val_AP=0.32182
+DONE mlp_activation_tanh_42: val AP=0.3392, 86.2s
+TRAIN mlp_activation_gelu_42
+EPOCH mlp_activation_gelu_42 1/50 loss=0.15223 train_acc=0.9482 val_acc=0.9452 val_AP=0.29011
+EPOCH mlp_activation_gelu_42 2/50 loss=0.14410 train_acc=0.9499 val_acc=0.9474 val_AP=0.31778
+EPOCH mlp_activation_gelu_42 3/50 loss=0.14054 train_acc=0.9513 val_acc=0.9446 val_AP=0.31720
+EPOCH mlp_activation_gelu_42 4/50 loss=0.13719 train_acc=0.9524 val_acc=0.9459 val_AP=0.32968
+EPOCH mlp_activation_gelu_42 5/50 loss=0.13234 train_acc=0.9536 val_acc=0.9458 val_AP=0.32577
+EPOCH mlp_activation_gelu_42 6/50 loss=0.12940 train_acc=0.9532 val_acc=0.9457 val_AP=0.30991
+EPOCH mlp_activation_gelu_42 7/50 loss=0.12586 train_acc=0.9550 val_acc=0.9455 val_AP=0.32224
+EPOCH mlp_activation_gelu_42 8/50 loss=0.12304 train_acc=0.9552 val_acc=0.9443 val_AP=0.30666
+EPOCH mlp_activation_gelu_42 9/50 loss=0.12000 train_acc=0.9564 val_acc=0.9448 val_AP=0.30429
+DONE mlp_activation_gelu_42: val AP=0.3297, 48.6s
+TRAIN mlp_activation_identity_42
+EPOCH mlp_activation_identity_42 1/50 loss=0.17147 train_acc=0.9438 val_acc=0.9476 val_AP=0.26793
+EPOCH mlp_activation_identity_42 2/50 loss=0.16924 train_acc=0.9441 val_acc=0.9474 val_AP=0.27759
+EPOCH mlp_activation_identity_42 3/50 loss=0.16909 train_acc=0.9442 val_acc=0.9479 val_AP=0.29264
+EPOCH mlp_activation_identity_42 4/50 loss=0.17073 train_acc=0.9442 val_acc=0.9472 val_AP=0.29224
+EPOCH mlp_activation_identity_42 5/50 loss=0.16975 train_acc=0.9440 val_acc=0.9483 val_AP=0.29607
+EPOCH mlp_activation_identity_42 6/50 loss=0.17028 train_acc=0.9434 val_acc=0.9475 val_AP=0.28186
+EPOCH mlp_activation_identity_42 7/50 loss=0.16835 train_acc=0.9442 val_acc=0.9477 val_AP=0.30060
+EPOCH mlp_activation_identity_42 8/50 loss=0.16800 train_acc=0.9448 val_acc=0.9478 val_AP=0.29119
+EPOCH mlp_activation_identity_42 9/50 loss=0.16807 train_acc=0.9444 val_acc=0.9466 val_AP=0.29124
+EPOCH mlp_activation_identity_42 10/50 loss=0.16843 train_acc=0.9440 val_acc=0.9486 val_AP=0.30937
+EPOCH mlp_activation_identity_42 11/50 loss=0.16802 train_acc=0.9446 val_acc=0.9480 val_AP=0.29498
+EPOCH mlp_activation_identity_42 12/50 loss=0.16841 train_acc=0.9447 val_acc=0.9482 val_AP=0.30917
+EPOCH mlp_activation_identity_42 13/50 loss=0.16838 train_acc=0.9440 val_acc=0.9477 val_AP=0.28842
+EPOCH mlp_activation_identity_42 14/50 loss=0.16997 train_acc=0.9435 val_acc=0.9478 val_AP=0.29911
+EPOCH mlp_activation_identity_42 15/50 loss=0.16795 train_acc=0.9443 val_acc=0.9470 val_AP=0.29911
+DONE mlp_activation_identity_42: val AP=0.3094, 71.8s
+TRAIN mlp_batch_size_32_42
+EPOCH mlp_batch_size_32_42 1/50 loss=0.15238 train_acc=0.9476 val_acc=0.9471 val_AP=0.28483
+EPOCH mlp_batch_size_32_42 2/50 loss=0.14604 train_acc=0.9486 val_acc=0.9474 val_AP=0.30589
+EPOCH mlp_batch_size_32_42 3/50 loss=0.14230 train_acc=0.9498 val_acc=0.9477 val_AP=0.31549
+EPOCH mlp_batch_size_32_42 4/50 loss=0.14008 train_acc=0.9512 val_acc=0.9467 val_AP=0.31891
+EPOCH mlp_batch_size_32_42 5/50 loss=0.13531 train_acc=0.9520 val_acc=0.9476 val_AP=0.32103
+EPOCH mlp_batch_size_32_42 6/50 loss=0.13379 train_acc=0.9522 val_acc=0.9466 val_AP=0.31048
+EPOCH mlp_batch_size_32_42 7/50 loss=0.12993 train_acc=0.9537 val_acc=0.9470 val_AP=0.32650
+EPOCH mlp_batch_size_32_42 8/50 loss=0.12916 train_acc=0.9532 val_acc=0.9471 val_AP=0.32141
+EPOCH mlp_batch_size_32_42 9/50 loss=0.12747 train_acc=0.9540 val_acc=0.9470 val_AP=0.32645
+EPOCH mlp_batch_size_32_42 10/50 loss=0.12552 train_acc=0.9540 val_acc=0.9485 val_AP=0.32961
+EPOCH mlp_batch_size_32_42 11/50 loss=0.12364 train_acc=0.9539 val_acc=0.9474 val_AP=0.32344
+EPOCH mlp_batch_size_32_42 12/50 loss=0.12172 train_acc=0.9549 val_acc=0.9485 val_AP=0.33183
+EPOCH mlp_batch_size_32_42 13/50 loss=0.12098 train_acc=0.9549 val_acc=0.9487 val_AP=0.32191
+EPOCH mlp_batch_size_32_42 14/50 loss=0.11889 train_acc=0.9557 val_acc=0.9477 val_AP=0.31684
+EPOCH mlp_batch_size_32_42 15/50 loss=0.11880 train_acc=0.9555 val_acc=0.9480 val_AP=0.32278
+EPOCH mlp_batch_size_32_42 16/50 loss=0.11677 train_acc=0.9561 val_acc=0.9480 val_AP=0.31789
+EPOCH mlp_batch_size_32_42 17/50 loss=0.11428 train_acc=0.9573 val_acc=0.9463 val_AP=0.30913
+DONE mlp_batch_size_32_42: val AP=0.3318, 212.2s
+TRAIN mlp_batch_size_512_42
+EPOCH mlp_batch_size_512_42 1/50 loss=0.15503 train_acc=0.9453 val_acc=0.9479 val_AP=0.29498
+EPOCH mlp_batch_size_512_42 2/50 loss=0.14715 train_acc=0.9483 val_acc=0.9475 val_AP=0.31795
+EPOCH mlp_batch_size_512_42 3/50 loss=0.14291 train_acc=0.9497 val_acc=0.9474 val_AP=0.31673
+EPOCH mlp_batch_size_512_42 4/50 loss=0.13924 train_acc=0.9512 val_acc=0.9474 val_AP=0.32751
+EPOCH mlp_batch_size_512_42 5/50 loss=0.13637 train_acc=0.9522 val_acc=0.9463 val_AP=0.32162
+EPOCH mlp_batch_size_512_42 6/50 loss=0.13409 train_acc=0.9528 val_acc=0.9464 val_AP=0.30940
+EPOCH mlp_batch_size_512_42 7/50 loss=0.13290 train_acc=0.9541 val_acc=0.9462 val_AP=0.33345
+EPOCH mlp_batch_size_512_42 8/50 loss=0.13017 train_acc=0.9539 val_acc=0.9455 val_AP=0.31684
+EPOCH mlp_batch_size_512_42 9/50 loss=0.12826 train_acc=0.9547 val_acc=0.9454 val_AP=0.32539
+EPOCH mlp_batch_size_512_42 10/50 loss=0.12640 train_acc=0.9553 val_acc=0.9455 val_AP=0.33536
+EPOCH mlp_batch_size_512_42 11/50 loss=0.12542 train_acc=0.9552 val_acc=0.9470 val_AP=0.32455
+EPOCH mlp_batch_size_512_42 12/50 loss=0.12343 train_acc=0.9558 val_acc=0.9466 val_AP=0.32782
+EPOCH mlp_batch_size_512_42 13/50 loss=0.12228 train_acc=0.9560 val_acc=0.9476 val_AP=0.32858
+EPOCH mlp_batch_size_512_42 14/50 loss=0.12119 train_acc=0.9562 val_acc=0.9468 val_AP=0.32955
+EPOCH mlp_batch_size_512_42 15/50 loss=0.11899 train_acc=0.9572 val_acc=0.9469 val_AP=0.32431
+DONE mlp_batch_size_512_42: val AP=0.3354, 47.2s
+TRAIN mlp_lr_0.01_42
+EPOCH mlp_lr_0.01_42 1/50 loss=0.16303 train_acc=0.9448 val_acc=0.9454 val_AP=0.27167
+EPOCH mlp_lr_0.01_42 2/50 loss=0.16229 train_acc=0.9427 val_acc=0.9468 val_AP=0.27655
+EPOCH mlp_lr_0.01_42 3/50 loss=0.15659 train_acc=0.9447 val_acc=0.9474 val_AP=0.29794
+EPOCH mlp_lr_0.01_42 4/50 loss=0.15212 train_acc=0.9474 val_acc=0.9486 val_AP=0.31022
+EPOCH mlp_lr_0.01_42 5/50 loss=0.16031 train_acc=0.9440 val_acc=0.9477 val_AP=0.24989
+EPOCH mlp_lr_0.01_42 6/50 loss=0.15468 train_acc=0.9445 val_acc=0.9473 val_AP=0.28885
+EPOCH mlp_lr_0.01_42 7/50 loss=0.14359 train_acc=0.9501 val_acc=0.9476 val_AP=0.30750
+EPOCH mlp_lr_0.01_42 8/50 loss=0.14605 train_acc=0.9490 val_acc=0.9491 val_AP=0.32009
+EPOCH mlp_lr_0.01_42 9/50 loss=0.14219 train_acc=0.9512 val_acc=0.9467 val_AP=0.30246
+EPOCH mlp_lr_0.01_42 10/50 loss=0.14393 train_acc=0.9482 val_acc=0.9484 val_AP=0.31854
+EPOCH mlp_lr_0.01_42 11/50 loss=0.14158 train_acc=0.9500 val_acc=0.9464 val_AP=0.29925
+EPOCH mlp_lr_0.01_42 12/50 loss=0.14562 train_acc=0.9468 val_acc=0.9483 val_AP=0.31517
+EPOCH mlp_lr_0.01_42 13/50 loss=0.13870 train_acc=0.9513 val_acc=0.9471 val_AP=0.30583
+DONE mlp_lr_0.01_42: val AP=0.3201, 66.6s
+TRAIN mlp_lr_0.0001_42
+EPOCH mlp_lr_0.0001_42 1/50 loss=0.16507 train_acc=0.9415 val_acc=0.9463 val_AP=0.27636
+EPOCH mlp_lr_0.0001_42 2/50 loss=0.15716 train_acc=0.9452 val_acc=0.9478 val_AP=0.30376
+EPOCH mlp_lr_0.0001_42 3/50 loss=0.15276 train_acc=0.9466 val_acc=0.9477 val_AP=0.31447
+EPOCH mlp_lr_0.0001_42 4/50 loss=0.14908 train_acc=0.9480 val_acc=0.9476 val_AP=0.32681
+EPOCH mlp_lr_0.0001_42 5/50 loss=0.14637 train_acc=0.9488 val_acc=0.9475 val_AP=0.32756
+EPOCH mlp_lr_0.0001_42 6/50 loss=0.14437 train_acc=0.9491 val_acc=0.9479 val_AP=0.32337
+EPOCH mlp_lr_0.0001_42 7/50 loss=0.14195 train_acc=0.9501 val_acc=0.9472 val_AP=0.33436
+EPOCH mlp_lr_0.0001_42 8/50 loss=0.14031 train_acc=0.9506 val_acc=0.9468 val_AP=0.32698
+EPOCH mlp_lr_0.0001_42 9/50 loss=0.13840 train_acc=0.9516 val_acc=0.9459 val_AP=0.32782
+EPOCH mlp_lr_0.0001_42 10/50 loss=0.13696 train_acc=0.9520 val_acc=0.9467 val_AP=0.33506
+EPOCH mlp_lr_0.0001_42 11/50 loss=0.13573 train_acc=0.9523 val_acc=0.9470 val_AP=0.33246
+EPOCH mlp_lr_0.0001_42 12/50 loss=0.13465 train_acc=0.9526 val_acc=0.9459 val_AP=0.32626
+EPOCH mlp_lr_0.0001_42 13/50 loss=0.13378 train_acc=0.9528 val_acc=0.9475 val_AP=0.32215
+EPOCH mlp_lr_0.0001_42 14/50 loss=0.13316 train_acc=0.9530 val_acc=0.9484 val_AP=0.33026
+EPOCH mlp_lr_0.0001_42 15/50 loss=0.13099 train_acc=0.9538 val_acc=0.9455 val_AP=0.32464
+DONE mlp_lr_0.0001_42: val AP=0.3351, 73.5s
+TRAIN mlp_dropout_0.0_42
+EPOCH mlp_dropout_0.0_42 1/50 loss=0.15039 train_acc=0.9481 val_acc=0.9455 val_AP=0.28900
+EPOCH mlp_dropout_0.0_42 2/50 loss=0.14178 train_acc=0.9505 val_acc=0.9480 val_AP=0.31555
+EPOCH mlp_dropout_0.0_42 3/50 loss=0.13638 train_acc=0.9520 val_acc=0.9465 val_AP=0.31810
+EPOCH mlp_dropout_0.0_42 4/50 loss=0.13306 train_acc=0.9532 val_acc=0.9471 val_AP=0.32421
+EPOCH mlp_dropout_0.0_42 5/50 loss=0.12687 train_acc=0.9545 val_acc=0.9464 val_AP=0.32987
+EPOCH mlp_dropout_0.0_42 6/50 loss=0.12082 train_acc=0.9560 val_acc=0.9434 val_AP=0.30211
+EPOCH mlp_dropout_0.0_42 7/50 loss=0.11649 train_acc=0.9578 val_acc=0.9448 val_AP=0.32266
+EPOCH mlp_dropout_0.0_42 8/50 loss=0.11135 train_acc=0.9599 val_acc=0.9370 val_AP=0.29975
+EPOCH mlp_dropout_0.0_42 9/50 loss=0.10846 train_acc=0.9612 val_acc=0.9381 val_AP=0.30205
+EPOCH mlp_dropout_0.0_42 10/50 loss=0.10566 train_acc=0.9623 val_acc=0.9349 val_AP=0.30310
+DONE mlp_dropout_0.0_42: val AP=0.3299, 42.6s
+TRAIN mlp_dropout_0.5_42
+EPOCH mlp_dropout_0.5_42 1/50 loss=0.15744 train_acc=0.9450 val_acc=0.9474 val_AP=0.28559
+EPOCH mlp_dropout_0.5_42 2/50 loss=0.15172 train_acc=0.9467 val_acc=0.9478 val_AP=0.30401
+EPOCH mlp_dropout_0.5_42 3/50 loss=0.15117 train_acc=0.9472 val_acc=0.9474 val_AP=0.30168
+EPOCH mlp_dropout_0.5_42 4/50 loss=0.15049 train_acc=0.9473 val_acc=0.9486 val_AP=0.32215
+EPOCH mlp_dropout_0.5_42 5/50 loss=0.14673 train_acc=0.9488 val_acc=0.9490 val_AP=0.33162
+EPOCH mlp_dropout_0.5_42 6/50 loss=0.14447 train_acc=0.9489 val_acc=0.9484 val_AP=0.32052
+EPOCH mlp_dropout_0.5_42 7/50 loss=0.14393 train_acc=0.9490 val_acc=0.9496 val_AP=0.33042
+EPOCH mlp_dropout_0.5_42 8/50 loss=0.14207 train_acc=0.9496 val_acc=0.9473 val_AP=0.31396
+EPOCH mlp_dropout_0.5_42 9/50 loss=0.14185 train_acc=0.9499 val_acc=0.9475 val_AP=0.31805
+EPOCH mlp_dropout_0.5_42 10/50 loss=0.14133 train_acc=0.9507 val_acc=0.9488 val_AP=0.33061
+DONE mlp_dropout_0.5_42: val AP=0.3316, 51.7s
+TRAIN mlp_weight_decay_0.01_42
+EPOCH mlp_weight_decay_0.01_42 1/50 loss=0.17101 train_acc=0.9415 val_acc=0.9463 val_AP=0.26790
+EPOCH mlp_weight_decay_0.01_42 2/50 loss=0.16961 train_acc=0.9415 val_acc=0.9463 val_AP=0.28872
+EPOCH mlp_weight_decay_0.01_42 3/50 loss=0.16800 train_acc=0.9415 val_acc=0.9463 val_AP=0.30906
+EPOCH mlp_weight_decay_0.01_42 4/50 loss=0.16925 train_acc=0.9415 val_acc=0.9463 val_AP=0.29674
+EPOCH mlp_weight_decay_0.01_42 5/50 loss=0.16769 train_acc=0.9415 val_acc=0.9463 val_AP=0.32027
+EPOCH mlp_weight_decay_0.01_42 6/50 loss=0.16857 train_acc=0.9415 val_acc=0.9463 val_AP=0.30026
+EPOCH mlp_weight_decay_0.01_42 7/50 loss=0.16750 train_acc=0.9415 val_acc=0.9463 val_AP=0.31552
+EPOCH mlp_weight_decay_0.01_42 8/50 loss=0.16851 train_acc=0.9415 val_acc=0.9463 val_AP=0.30177
+EPOCH mlp_weight_decay_0.01_42 9/50 loss=0.17021 train_acc=0.9415 val_acc=0.9463 val_AP=0.30528
+EPOCH mlp_weight_decay_0.01_42 10/50 loss=0.16993 train_acc=0.9415 val_acc=0.9463 val_AP=0.31558
+DONE mlp_weight_decay_0.01_42: val AP=0.3203, 94.3s
+TRAIN mlp_loss_mse_42
+EPOCH mlp_loss_mse_42 1/50 loss=0.04209 train_acc=0.9484 val_acc=0.9462 val_AP=0.28252
+EPOCH mlp_loss_mse_42 2/50 loss=0.03994 train_acc=0.9500 val_acc=0.9479 val_AP=0.30287
+EPOCH mlp_loss_mse_42 3/50 loss=0.03873 train_acc=0.9517 val_acc=0.9461 val_AP=0.31534
+EPOCH mlp_loss_mse_42 4/50 loss=0.03773 train_acc=0.9532 val_acc=0.9458 val_AP=0.30885
+EPOCH mlp_loss_mse_42 5/50 loss=0.03710 train_acc=0.9537 val_acc=0.9481 val_AP=0.32243
+EPOCH mlp_loss_mse_42 6/50 loss=0.03641 train_acc=0.9545 val_acc=0.9457 val_AP=0.30540
+EPOCH mlp_loss_mse_42 7/50 loss=0.03549 train_acc=0.9562 val_acc=0.9451 val_AP=0.31741
+EPOCH mlp_loss_mse_42 8/50 loss=0.03554 train_acc=0.9556 val_acc=0.9448 val_AP=0.31008
+EPOCH mlp_loss_mse_42 9/50 loss=0.03478 train_acc=0.9566 val_acc=0.9449 val_AP=0.30802
+EPOCH mlp_loss_mse_42 10/50 loss=0.03434 train_acc=0.9571 val_acc=0.9450 val_AP=0.31508
+DONE mlp_loss_mse_42: val AP=0.3224, 48.5s
+TRAIN mlp_loss_weighted_bce_42
+EPOCH mlp_loss_weighted_bce_42 1/50 loss=0.78570 train_acc=0.7839 val_acc=0.7155 val_AP=0.30594
+EPOCH mlp_loss_weighted_bce_42 2/50 loss=0.73644 train_acc=0.7995 val_acc=0.7175 val_AP=0.33399
+EPOCH mlp_loss_weighted_bce_42 3/50 loss=0.70130 train_acc=0.8272 val_acc=0.7527 val_AP=0.32660
+EPOCH mlp_loss_weighted_bce_42 4/50 loss=0.68074 train_acc=0.8309 val_acc=0.7530 val_AP=0.34115
+EPOCH mlp_loss_weighted_bce_42 5/50 loss=0.65193 train_acc=0.8289 val_acc=0.7509 val_AP=0.33612
+EPOCH mlp_loss_weighted_bce_42 6/50 loss=0.62941 train_acc=0.8193 val_acc=0.7184 val_AP=0.31477
+EPOCH mlp_loss_weighted_bce_42 7/50 loss=0.62340 train_acc=0.8371 val_acc=0.7485 val_AP=0.33602
+EPOCH mlp_loss_weighted_bce_42 8/50 loss=0.62189 train_acc=0.8158 val_acc=0.7138 val_AP=0.31354
+EPOCH mlp_loss_weighted_bce_42 9/50 loss=0.61078 train_acc=0.8152 val_acc=0.7195 val_AP=0.32592
+DONE mlp_loss_weighted_bce_42: val AP=0.3412, 44.4s
+TRAIN mlp_loss_focal_42
+EPOCH mlp_loss_focal_42 1/50 loss=0.04128 train_acc=0.9476 val_acc=0.9473 val_AP=0.30502
+EPOCH mlp_loss_focal_42 2/50 loss=0.03966 train_acc=0.9485 val_acc=0.9489 val_AP=0.32679
+EPOCH mlp_loss_focal_42 3/50 loss=0.03846 train_acc=0.9500 val_acc=0.9482 val_AP=0.32787
+EPOCH mlp_loss_focal_42 4/50 loss=0.03794 train_acc=0.9506 val_acc=0.9487 val_AP=0.34216
+EPOCH mlp_loss_focal_42 5/50 loss=0.03657 train_acc=0.9511 val_acc=0.9495 val_AP=0.34936
+EPOCH mlp_loss_focal_42 6/50 loss=0.03563 train_acc=0.9524 val_acc=0.9493 val_AP=0.32982
+EPOCH mlp_loss_focal_42 7/50 loss=0.03495 train_acc=0.9533 val_acc=0.9482 val_AP=0.34323
+EPOCH mlp_loss_focal_42 8/50 loss=0.03501 train_acc=0.9528 val_acc=0.9475 val_AP=0.33118
+EPOCH mlp_loss_focal_42 9/50 loss=0.03414 train_acc=0.9536 val_acc=0.9481 val_AP=0.32749
+EPOCH mlp_loss_focal_42 10/50 loss=0.03403 train_acc=0.9548 val_acc=0.9484 val_AP=0.34114
+DONE mlp_loss_focal_42: val AP=0.3494, 51.3s
+TRAIN textcnn_42
+EPOCH textcnn_42 1/50 loss=0.16018 train_acc=0.9457 val_acc=0.9484 val_AP=0.27967
+EPOCH textcnn_42 2/50 loss=0.14928 train_acc=0.9479 val_acc=0.9476 val_AP=0.29796
+EPOCH textcnn_42 3/50 loss=0.14785 train_acc=0.9470 val_acc=0.9485 val_AP=0.30847
+EPOCH textcnn_42 4/50 loss=0.14432 train_acc=0.9480 val_acc=0.9480 val_AP=0.30190
+EPOCH textcnn_42 5/50 loss=0.13291 train_acc=0.9514 val_acc=0.9435 val_AP=0.29642
+EPOCH textcnn_42 6/50 loss=0.13197 train_acc=0.9509 val_acc=0.9481 val_AP=0.29690
+EPOCH textcnn_42 7/50 loss=0.12661 train_acc=0.9536 val_acc=0.9419 val_AP=0.28023
+EPOCH textcnn_42 8/50 loss=0.12395 train_acc=0.9537 val_acc=0.9393 val_AP=0.25693
+DONE textcnn_42: val AP=0.3085, 2824.5s
+TRAIN final_fc_43
+EPOCH final_fc_43 1/50 loss=0.27772 train_acc=0.9429 val_acc=0.9455 val_AP=0.27613
+EPOCH final_fc_43 2/50 loss=0.19287 train_acc=0.9438 val_acc=0.9479 val_AP=0.29609
+EPOCH final_fc_43 3/50 loss=0.17266 train_acc=0.9443 val_acc=0.9485 val_AP=0.30487
+EPOCH final_fc_43 4/50 loss=0.16819 train_acc=0.9442 val_acc=0.9484 val_AP=0.30416
+EPOCH final_fc_43 5/50 loss=0.16728 train_acc=0.9445 val_acc=0.9478 val_AP=0.29791
+EPOCH final_fc_43 6/50 loss=0.16698 train_acc=0.9442 val_acc=0.9481 val_AP=0.30480
+EPOCH final_fc_43 7/50 loss=0.16673 train_acc=0.9446 val_acc=0.9478 val_AP=0.30489
+EPOCH final_fc_43 8/50 loss=0.16689 train_acc=0.9443 val_acc=0.9476 val_AP=0.29860
+DONE final_fc_43: val AP=0.3049, 17.3s
+TRAIN final_fc_44
+EPOCH final_fc_44 1/50 loss=0.27052 train_acc=0.9435 val_acc=0.9468 val_AP=0.27599
+EPOCH final_fc_44 2/50 loss=0.19125 train_acc=0.9439 val_acc=0.9478 val_AP=0.29147
+EPOCH final_fc_44 3/50 loss=0.17247 train_acc=0.9443 val_acc=0.9486 val_AP=0.30384
+EPOCH final_fc_44 4/50 loss=0.16803 train_acc=0.9444 val_acc=0.9487 val_AP=0.29972
+EPOCH final_fc_44 5/50 loss=0.16729 train_acc=0.9441 val_acc=0.9481 val_AP=0.29858
+EPOCH final_fc_44 6/50 loss=0.16693 train_acc=0.9445 val_acc=0.9483 val_AP=0.30469
+EPOCH final_fc_44 7/50 loss=0.16688 train_acc=0.9444 val_acc=0.9478 val_AP=0.30041
+EPOCH final_fc_44 8/50 loss=0.16683 train_acc=0.9447 val_acc=0.9474 val_AP=0.29647
+EPOCH final_fc_44 9/50 loss=0.16685 train_acc=0.9447 val_acc=0.9477 val_AP=0.30300
+EPOCH final_fc_44 10/50 loss=0.16681 train_acc=0.9445 val_acc=0.9476 val_AP=0.30372
+EPOCH final_fc_44 11/50 loss=0.16666 train_acc=0.9445 val_acc=0.9478 val_AP=0.30102
+DONE final_fc_44: val AP=0.3047, 24.0s
+TRAIN final_mlp_43
+EPOCH final_mlp_43 1/50 loss=0.04122 train_acc=0.9476 val_acc=0.9482 val_AP=0.32428
+EPOCH final_mlp_43 2/50 loss=0.03981 train_acc=0.9485 val_acc=0.9492 val_AP=0.32176
+EPOCH final_mlp_43 3/50 loss=0.03820 train_acc=0.9502 val_acc=0.9480 val_AP=0.32893
+EPOCH final_mlp_43 4/50 loss=0.03727 train_acc=0.9512 val_acc=0.9493 val_AP=0.34306
+EPOCH final_mlp_43 5/50 loss=0.03626 train_acc=0.9524 val_acc=0.9468 val_AP=0.32712
+EPOCH final_mlp_43 6/50 loss=0.03560 train_acc=0.9516 val_acc=0.9479 val_AP=0.32588
+EPOCH final_mlp_43 7/50 loss=0.03515 train_acc=0.9539 val_acc=0.9447 val_AP=0.32631
+EPOCH final_mlp_43 8/50 loss=0.03417 train_acc=0.9537 val_acc=0.9475 val_AP=0.33269
+EPOCH final_mlp_43 9/50 loss=0.03401 train_acc=0.9548 val_acc=0.9462 val_AP=0.31506
+DONE final_mlp_43: val AP=0.3431, 46.3s
+TRAIN final_mlp_44
+EPOCH final_mlp_44 1/50 loss=0.04146 train_acc=0.9477 val_acc=0.9476 val_AP=0.31565
+EPOCH final_mlp_44 2/50 loss=0.03962 train_acc=0.9493 val_acc=0.9473 val_AP=0.31985
+EPOCH final_mlp_44 3/50 loss=0.03840 train_acc=0.9499 val_acc=0.9496 val_AP=0.33786
+EPOCH final_mlp_44 4/50 loss=0.03758 train_acc=0.9506 val_acc=0.9493 val_AP=0.33092
+EPOCH final_mlp_44 5/50 loss=0.03691 train_acc=0.9510 val_acc=0.9490 val_AP=0.33746
+EPOCH final_mlp_44 6/50 loss=0.03598 train_acc=0.9523 val_acc=0.9481 val_AP=0.33383
+EPOCH final_mlp_44 7/50 loss=0.03502 train_acc=0.9540 val_acc=0.9476 val_AP=0.32956
+EPOCH final_mlp_44 8/50 loss=0.03464 train_acc=0.9539 val_acc=0.9477 val_AP=0.32949
+DONE final_mlp_44: val AP=0.3379, 41.1s
+TRAIN final_textcnn_43
+EPOCH final_textcnn_43 1/50 loss=0.16091 train_acc=0.9444 val_acc=0.9482 val_AP=0.27805
+EPOCH final_textcnn_43 2/50 loss=0.15833 train_acc=0.9451 val_acc=0.9479 val_AP=0.29351
+EPOCH final_textcnn_43 3/50 loss=0.14287 train_acc=0.9487 val_acc=0.9479 val_AP=0.30907
+EPOCH final_textcnn_43 4/50 loss=0.13832 train_acc=0.9500 val_acc=0.9480 val_AP=0.31047
+EPOCH final_textcnn_43 5/50 loss=0.13431 train_acc=0.9513 val_acc=0.9425 val_AP=0.30335
+EPOCH final_textcnn_43 6/50 loss=0.12933 train_acc=0.9522 val_acc=0.9402 val_AP=0.28105
+EPOCH final_textcnn_43 7/50 loss=0.12756 train_acc=0.9542 val_acc=0.9399 val_AP=0.28284
+EPOCH final_textcnn_43 8/50 loss=0.12384 train_acc=0.9542 val_acc=0.9428 val_AP=0.29895
+EPOCH final_textcnn_43 9/50 loss=0.12123 train_acc=0.9549 val_acc=0.9444 val_AP=0.30205
+DONE final_textcnn_43: val AP=0.3105, 3194.4s
+TRAIN final_textcnn_44
+EPOCH final_textcnn_44 1/50 loss=0.15917 train_acc=0.9449 val_acc=0.9488 val_AP=0.29026
+EPOCH final_textcnn_44 2/50 loss=0.15313 train_acc=0.9457 val_acc=0.9481 val_AP=0.28675
+EPOCH final_textcnn_44 3/50 loss=0.14676 train_acc=0.9471 val_acc=0.9493 val_AP=0.30400
+EPOCH final_textcnn_44 4/50 loss=0.13811 train_acc=0.9506 val_acc=0.9465 val_AP=0.30304
+EPOCH final_textcnn_44 5/50 loss=0.13627 train_acc=0.9501 val_acc=0.9466 val_AP=0.30113
+EPOCH final_textcnn_44 6/50 loss=0.12960 train_acc=0.9519 val_acc=0.9454 val_AP=0.28893
+EPOCH final_textcnn_44 7/50 loss=0.12729 train_acc=0.9529 val_acc=0.9458 val_AP=0.29655
+EPOCH final_textcnn_44 8/50 loss=0.12436 train_acc=0.9536 val_acc=0.9425 val_AP=0.28521
+DONE final_textcnn_44: val AP=0.3040, 2846.7s
+TRAIN context_attack_42
+EPOCH context_attack_42 1/50 loss=0.05255 train_acc=0.9407 val_acc=0.9435 val_AP=0.15423
+EPOCH context_attack_42 2/50 loss=0.05146 train_acc=0.9415 val_acc=0.9463 val_AP=0.16751
+EPOCH context_attack_42 3/50 loss=0.05111 train_acc=0.9416 val_acc=0.9463 val_AP=0.17315
+EPOCH context_attack_42 4/50 loss=0.05100 train_acc=0.9416 val_acc=0.9463 val_AP=0.17367
+EPOCH context_attack_42 5/50 loss=0.05004 train_acc=0.9415 val_acc=0.9463 val_AP=0.17990
+EPOCH context_attack_42 6/50 loss=0.04976 train_acc=0.9415 val_acc=0.9461 val_AP=0.17817
+EPOCH context_attack_42 7/50 loss=0.04933 train_acc=0.9414 val_acc=0.9461 val_AP=0.17938
+EPOCH context_attack_42 8/50 loss=0.04897 train_acc=0.9416 val_acc=0.9462 val_AP=0.18015
+EPOCH context_attack_42 9/50 loss=0.04966 train_acc=0.9416 val_acc=0.9463 val_AP=0.18562
+EPOCH context_attack_42 10/50 loss=0.04933 train_acc=0.9415 val_acc=0.9463 val_AP=0.18695
+EPOCH context_attack_42 11/50 loss=0.04875 train_acc=0.9416 val_acc=0.9463 val_AP=0.17900
+EPOCH context_attack_42 12/50 loss=0.04806 train_acc=0.9415 val_acc=0.9460 val_AP=0.18417
+EPOCH context_attack_42 13/50 loss=0.04806 train_acc=0.9416 val_acc=0.9462 val_AP=0.18108
+EPOCH context_attack_42 14/50 loss=0.04789 train_acc=0.9415 val_acc=0.9463 val_AP=0.18471
+EPOCH context_attack_42 15/50 loss=0.04804 train_acc=0.9416 val_acc=0.9463 val_AP=0.18584
+DONE context_attack_42: val AP=0.1870, 78.5s
+TRAIN context_attack_43
+EPOCH context_attack_43 1/50 loss=0.05252 train_acc=0.9415 val_acc=0.9463 val_AP=0.16419
+EPOCH context_attack_43 2/50 loss=0.05188 train_acc=0.9415 val_acc=0.9463 val_AP=0.16673
+EPOCH context_attack_43 3/50 loss=0.05109 train_acc=0.9415 val_acc=0.9463 val_AP=0.17027
+EPOCH context_attack_43 4/50 loss=0.05104 train_acc=0.9416 val_acc=0.9463 val_AP=0.17327
+EPOCH context_attack_43 5/50 loss=0.05039 train_acc=0.9415 val_acc=0.9463 val_AP=0.17964
+EPOCH context_attack_43 6/50 loss=0.05001 train_acc=0.9415 val_acc=0.9463 val_AP=0.18231
+EPOCH context_attack_43 7/50 loss=0.05005 train_acc=0.9416 val_acc=0.9463 val_AP=0.17996
+EPOCH context_attack_43 8/50 loss=0.04924 train_acc=0.9415 val_acc=0.9463 val_AP=0.18223
+EPOCH context_attack_43 9/50 loss=0.04952 train_acc=0.9416 val_acc=0.9463 val_AP=0.17950
+EPOCH context_attack_43 10/50 loss=0.04872 train_acc=0.9416 val_acc=0.9463 val_AP=0.18482
+EPOCH context_attack_43 11/50 loss=0.04853 train_acc=0.9416 val_acc=0.9463 val_AP=0.17732
+EPOCH context_attack_43 12/50 loss=0.04829 train_acc=0.9414 val_acc=0.9457 val_AP=0.18141
+EPOCH context_attack_43 13/50 loss=0.04816 train_acc=0.9416 val_acc=0.9462 val_AP=0.18680
+EPOCH context_attack_43 14/50 loss=0.04794 train_acc=0.9416 val_acc=0.9463 val_AP=0.18395
+EPOCH context_attack_43 15/50 loss=0.04780 train_acc=0.9416 val_acc=0.9463 val_AP=0.18070
+EPOCH context_attack_43 16/50 loss=0.04779 train_acc=0.9416 val_acc=0.9463 val_AP=0.19092
+EPOCH context_attack_43 17/50 loss=0.04769 train_acc=0.9416 val_acc=0.9462 val_AP=0.18085
+EPOCH context_attack_43 18/50 loss=0.04748 train_acc=0.9416 val_acc=0.9461 val_AP=0.18952
+EPOCH context_attack_43 19/50 loss=0.04717 train_acc=0.9416 val_acc=0.9462 val_AP=0.18723
+EPOCH context_attack_43 20/50 loss=0.04693 train_acc=0.9416 val_acc=0.9462 val_AP=0.18578
+EPOCH context_attack_43 21/50 loss=0.04725 train_acc=0.9416 val_acc=0.9456 val_AP=0.18019
+DONE context_attack_43: val AP=0.1909, 110.6s
+TRAIN context_attack_44
+EPOCH context_attack_44 1/50 loss=0.05300 train_acc=0.9415 val_acc=0.9463 val_AP=0.15524
+EPOCH context_attack_44 2/50 loss=0.05171 train_acc=0.9415 val_acc=0.9463 val_AP=0.15925
+EPOCH context_attack_44 3/50 loss=0.05094 train_acc=0.9415 val_acc=0.9463 val_AP=0.17332
+EPOCH context_attack_44 4/50 loss=0.05071 train_acc=0.9415 val_acc=0.9463 val_AP=0.17384
+EPOCH context_attack_44 5/50 loss=0.05011 train_acc=0.9415 val_acc=0.9463 val_AP=0.17742
+EPOCH context_attack_44 6/50 loss=0.04993 train_acc=0.9415 val_acc=0.9463 val_AP=0.17790
+EPOCH context_attack_44 7/50 loss=0.04982 train_acc=0.9415 val_acc=0.9463 val_AP=0.18279
+EPOCH context_attack_44 8/50 loss=0.04913 train_acc=0.9415 val_acc=0.9461 val_AP=0.18368
+EPOCH context_attack_44 9/50 loss=0.04886 train_acc=0.9415 val_acc=0.9444 val_AP=0.18594
+EPOCH context_attack_44 10/50 loss=0.04872 train_acc=0.9416 val_acc=0.9462 val_AP=0.18986
+EPOCH context_attack_44 11/50 loss=0.04865 train_acc=0.9417 val_acc=0.9460 val_AP=0.18994
+EPOCH context_attack_44 12/50 loss=0.04819 train_acc=0.9408 val_acc=0.9431 val_AP=0.18045
+EPOCH context_attack_44 13/50 loss=0.04807 train_acc=0.9416 val_acc=0.9462 val_AP=0.17587
+EPOCH context_attack_44 14/50 loss=0.04779 train_acc=0.9416 val_acc=0.9461 val_AP=0.18873
+EPOCH context_attack_44 15/50 loss=0.04767 train_acc=0.9416 val_acc=0.9462 val_AP=0.18679
+DONE context_attack_44: val AP=0.1899, 78.7s
+TRAIN context_defense_42
+EPOCH context_defense_42 1/50 loss=0.05234 train_acc=0.9417 val_acc=0.9461 val_AP=0.16902
+EPOCH context_defense_42 2/50 loss=0.05141 train_acc=0.9419 val_acc=0.9453 val_AP=0.16981
+EPOCH context_defense_42 3/50 loss=0.05130 train_acc=0.9421 val_acc=0.9459 val_AP=0.16247
+EPOCH context_defense_42 4/50 loss=0.05148 train_acc=0.9421 val_acc=0.9456 val_AP=0.16714
+EPOCH context_defense_42 5/50 loss=0.05089 train_acc=0.9419 val_acc=0.9456 val_AP=0.13972
+EPOCH context_defense_42 6/50 loss=0.05030 train_acc=0.9419 val_acc=0.9461 val_AP=0.15242
+EPOCH context_defense_42 7/50 loss=0.04991 train_acc=0.9430 val_acc=0.9444 val_AP=0.14609
+DONE context_defense_42: val AP=0.1698, 36.5s
+TRAIN context_defense_43
+EPOCH context_defense_43 1/50 loss=0.05230 train_acc=0.9417 val_acc=0.9463 val_AP=0.18037
+EPOCH context_defense_43 2/50 loss=0.05187 train_acc=0.9417 val_acc=0.9466 val_AP=0.19728
+EPOCH context_defense_43 3/50 loss=0.05147 train_acc=0.9417 val_acc=0.9466 val_AP=0.19422
+EPOCH context_defense_43 4/50 loss=0.05087 train_acc=0.9422 val_acc=0.9461 val_AP=0.16289
+EPOCH context_defense_43 5/50 loss=0.05051 train_acc=0.9416 val_acc=0.9435 val_AP=0.17033
+EPOCH context_defense_43 6/50 loss=0.05066 train_acc=0.9419 val_acc=0.9461 val_AP=0.16247
+EPOCH context_defense_43 7/50 loss=0.05025 train_acc=0.9427 val_acc=0.9430 val_AP=0.15424
+DONE context_defense_43: val AP=0.1973, 36.5s
+TRAIN context_defense_44
+EPOCH context_defense_44 1/50 loss=0.05212 train_acc=0.9417 val_acc=0.9463 val_AP=0.20778
+EPOCH context_defense_44 2/50 loss=0.05156 train_acc=0.9423 val_acc=0.9465 val_AP=0.18627
+EPOCH context_defense_44 3/50 loss=0.05124 train_acc=0.9421 val_acc=0.9457 val_AP=0.18057
+EPOCH context_defense_44 4/50 loss=0.05093 train_acc=0.9417 val_acc=0.9458 val_AP=0.16276
+EPOCH context_defense_44 5/50 loss=0.05070 train_acc=0.9420 val_acc=0.9458 val_AP=0.15874
+EPOCH context_defense_44 6/50 loss=0.05025 train_acc=0.9422 val_acc=0.9452 val_AP=0.16833
+DONE context_defense_44: val AP=0.2078, 31.3s

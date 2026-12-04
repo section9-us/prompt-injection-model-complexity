@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "repeat_seeds": [42, 43, 44],
+  "device": "auto",
+  "torch_threads": 4,
+  "features": {"svd_dim": 128, "max_features": 15000},
+  "base_mlp": {"depth": 3, "hidden_dim": 128, "activation": "relu", "dropout": 0.2, "weight_decay": 0.0, "loss": "bce", "lr": 0.001, "batch_size": 128, "max_epochs": 50, "patience": 5},
+  "textcnn": {"embedding_dim": 64, "filters": 48, "kernels": [3, 4, 5], "dropout": 0.2, "loss": "bce", "lr": 0.001, "batch_size": 128, "max_epochs": 50, "patience": 5},
+  "sequence": {"max_vocab": 20000, "attack_tokens": 128, "defense_tokens": 128},
+  "logistic_c": [0.1, 1.0, 10.0],
+  "xgboost_depths": [3, 6],
+  "selection_metric": "validation.average_precision",
+  "threshold_objective": "validation F1",
+  "notes": "All one-factor comparisons start from base_mlp. Depth counts all Linear layers including output. Context inputs use zero masks to retain identical parameter counts. Test is opened only after all configurations and seeds are frozen."
+}

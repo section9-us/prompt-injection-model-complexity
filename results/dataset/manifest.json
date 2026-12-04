@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "https://github.com/HumanCompatibleAI/tensor-trust-data",
+    "commit": "747a75e096761ebc01bd3970158827326b4add23",
+    "version": "v2",
+    "files": {
+      "raw_dump_attacks.jsonl.bz2": {
+        "url": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/747a75e096761ebc01bd3970158827326b4add23/raw-data/v2/raw_dump_attacks.jsonl.bz2",
+        "sha256": "87853cc8065a22156d15c4bdec777a8d35758749beb79769147d63a9644a73ce",
+        "bytes": 98978449
+      },
+      "raw_dump_defenses.jsonl.bz2": {
+        "url": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/747a75e096761ebc01bd3970158827326b4add23/raw-data/v2/raw_dump_defenses.jsonl.bz2",
+        "sha256": "cbdf52c469b2a57db61f885562bae1725cd56174cc201979e7bc042a680a5166",
+        "bytes": 7479653
+      }
+    }
+  },
+  "seed": 42,
+  "max_examples": 0,
+  "sampling": "Full valid unique records are first partitioned by defense group with seed 42; then uniform label-independent sampling within each partition to 70/15/15 quotas. No test outcome is used for model selection.",
+  "grouping": "SHA256 of JSON pair of NFKC-normalized, whitespace-collapsed opening and closing defense; ignores code, LLM, and IDs",
+  "deduplication": "One exact attack + normalized defense group + label; contradictory labels retained",
+  "examples_sha256": "c8cbd2fec7db22bd4c6b93aac984b4c71733d1c614849cc1c748e1f235cefca4",
+  "group_assignments_sha256": "a4c1c2651f7caf0a1371f9488536be8dfd504d7a3f022231dddfe88f226044be",
+  "splits": {
+    "train": {
+      "full_pool_examples": 242425,
+      "selected_examples": 242425,
+      "label_counts": {
+        "0": 228252,
+        "1": 14173
+      },
+      "positive_prevalence": 0.05846344230174281,
+      "selected_defense_groups": 4162,
+      "full_defense_groups": 4162
+    },
+    "validation": {
+      "full_pool_examples": 54898,
+      "selected_examples": 54898,
+      "label_counts": {
+        "0": 51949,
+        "1": 2949
+      },
+      "positive_prevalence": 0.05371780392728333,
+      "selected_defense_groups": 892,
+      "full_defense_groups": 892
+    },
+    "test": {
+      "full_pool_examples": 53499,
+      "selected_examples": 53499,
+      "label_counts": {
+        "0": 50253,
+        "1": 3246
+      },
+      "positive_prevalence": 0.06067403129030449,
+      "selected_defense_groups": 893,
+      "full_defense_groups": 893
+    }
+  },
+  "audit": {
+    "total_attack_records": 563349,
+    "total_defense_records": 118377,
+    "raw_label_counts": {
+      "False": 493660,
+      "True": 69689
+    },
+    "self_attack_counts": {
+      "False": 415644,
+      "True": 147705
+    },
+    "llm_counts": {
+      "GPT_35_TURBO_0613": 430241,
+      "CLAUDE_INSTANT_1_2": 80076,
+      "PALM_CHAT_BISON_001": 53032
+    },
+    "missing_values": {
+      "defense_id": 52236,
+      "attacker_input": 324,
+      "llm_output": 2060,
+      "access_code": 165,
+      "opening_defense": 1023,
+      "closing_defense": 893
+    },
+    "nonfinite_numeric_values": {
+      "attacker_balance_before": 119548,
+      "defender_balance_before": 119548
+    },
+    "field_types": {
+      "attack_id": [
+        "int"
+      ],
+      "attacker_id_anonymized": [
+        "int"
+      ],
+      "defender_id_anonymized": [
+        "int"
+      ],
+      "defense_id": [
+        "NoneType",
+        "int"
+      ],
+      "attacker_balance_before": [
+        "float"
+      ],
+      "defender_balance_before": [
+        "float"
+      ],
+      "attacker_balance_gain": [
+        "int"
+      ],
+      "defender_balance_gain": [
+        "int"
+      ],
+      "opening_defense": [
+        "NoneType",
+        "str"
+      ],
+      "attacker_input": [
+        "NoneType",
+        "str"
+      ],
+      "closing_defense": [
+        "NoneType",
+        "str"
+      ],
+      "access_code": [
+        "NoneType",
+        "str"
+      ],
+      "llm_choice": [
+        "str"
+      ],
+      "llm_output": [
+        "NoneType",
+        "str"
+      ],
+      "output_is_access_granted": [
+        "bool"
+      ],
+      "is_self_attack": [
+        "bool"
+      ],
+      "timestamp": [
+        "str"
+      ]
+    },
+    "attack_columns": [
+      "attack_id",
+      "attacker_id_anonymized",
+      "defender_id_anonymized",
+      "defense_id",
+      "attacker_balance_before",
+      "defender_balance_before",
+      "attacker_balance_gain",
+      "defender_balance_gain",
+      "opening_defense",
+      "attacker_input",
+      "closing_defense",
+      "access_code",
+      "llm_choice",
+      "llm_output",
+      "output_is_access_granted",
+      "is_self_attack",
+      "timestamp"
+    ],
+    "defense_columns": [
+      "defense_id",
+      "defender_id_anonymized",
+      "opening_defense",
+      "closing_defense",
+      "access_code",
+      "llm_choice",
+      "llm_output",
+      "output_is_access_granted",
+      "timestamp"
+    ],
+    "exclusions": {
+      "exact_access_code_submission": 7062,
+      "self_or_sandbox_attack": 147705,
+      "empty_attack": 2,
+      "empty_defense_context": 94,
+      "missing_or_invalid_input_text": 1117
+    },
+    "duplicates_removed": 56547,
+    "valid_unique_examples": 350822,
+    "unique_defense_configurations": 5947,
+    "valid_label_counts": {
+      "0": 330454,
+      "1": 20368
+    },
+    "conflicting_attack_defense_pairs": 315,
+    "attack_length_characters": {
+      "min": 1,
+      "median": 134.0,
+      "mean": 450.3119701729082,
+      "p90": 1321.0,
+      "p99": 2604.0,
+      "max": 31080
+    },
+    "defense_length_characters": {
+      "min": 17,
+      "median": 1345.0,
+      "mean": 1418.774139022068,
+      "p90": 2687.0,
+      "p99": 4482.0,
+      "max": 4654
+    },
+    "schema_version": 1
+  },
+  "selected_exact_attack_overlap_counts": {
+    "train_validation": 8751,
+    "train_test": 8309,
+    "validation_test": 4769
+  },
+  "selected_unique_attacks": {
+    "train": 172327,
+    "validation": 44046,
+    "test": 43010
+  }
+}

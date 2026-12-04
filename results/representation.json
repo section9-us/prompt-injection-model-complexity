@@ -1,0 +1,28 @@
+{
+  "cache_key": "e732c41d855fa4c538e3c94de220c69bb15ee2b83d60c4834d0163d09576bd73",
+  "dataset_sha256": "c8cbd2fec7db22bd4c6b93aac984b4c71733d1c614849cc1c748e1f235cefca4",
+  "source_sha256": "f9b9d37be3da09b9cabf61a7263a77842b33408f8d4879660dc658edbe7b94ab",
+  "environment_sha256": "ccfa03bdcf83747f5185302591b30da771750b3d06065d583a1a0df950ba0f92",
+  "file_sha256": "0baa6398c12c91d7d58f30df777beaba783fa24922abc781d5d4d06c3a8c6b84",
+  "fit_seconds": 75.75225503500002,
+  "representation": "separate TF-IDF / TruncatedSVD / StandardScaler; concatenation",
+  "svd_dim_per_side": 128,
+  "output_dim": 256,
+  "max_features_per_side": 15000,
+  "min_df": 2,
+  "seed": 42,
+  "fit_rows": 242425,
+  "fit_row_ids_sha256": "fce7ed88a9382b82319bf4316b0491f34e2c0473f65ad1b8e371ee91ef9f54a8",
+  "actual_svd_dimensions": {
+    "attack": 128,
+    "defense": 128
+  },
+  "vocabulary_sizes": {
+    "attack": 15000,
+    "defense": 15000
+  },
+  "explained_variance_ratios": {
+    "attack": 0.3670843243598938,
+    "defense": 0.6713264584541321
+  }
+}

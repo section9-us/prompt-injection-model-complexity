@@ -1,0 +1,13 @@
+{
+  "representation": "train-only token vocabulary; fixed attack/defense segments",
+  "vocabulary_size": 20000,
+  "sequence_length": 260,
+  "attack_token_budget": 128,
+  "defense_token_budget": 128,
+  "max_vocab": 20000,
+  "min_count": 2,
+  "truncation": "retain first tokens independently for each segment",
+  "cache_key": "b3dbf934ad087b6a22d06354392d8486f0f055a4663b26320d5f2e5d6b12cb1f",
+  "file_sha256": "07e350559035b0c233dddee5a98cbb8beef92bccc0071bc3d45b58663dfe4c74",
+  "fit_and_transform_seconds": 50.52378772099996
+}
